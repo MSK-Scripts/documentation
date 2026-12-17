@@ -56,7 +56,7 @@ teil, und der Bot lost die Gewinner automatisch aus, sobald die Zeit abgelaufen 
 | 🖥️ Web-Dashboard | Gewinnspiele und Einstellungen vollständig im Browser anlegen und verwalten, mit Discord-Login und ganz ohne Befehle |
 | 🏆 Öffentliche Ergebnisseiten | Jedes beendete Gewinnspiel bekommt eine teilbare Ergebnisseite mit den Gewinnern und der Teilnehmerzahl |
 | 🎟️ Tebex-Gutscheine für Gewinner | Verbinde deinen eigenen Tebex-Shop, jeder Gewinner bekommt per DM seinen eigenen Einmal-Rabattcode |
-| 🌐 Mehrsprachig | Englisch, Deutsch, Französisch, Spanisch, Ungarisch, Polnisch und Portugiesisch, je Server wählbar |
+| 🌐 Mehrsprachig | Englisch, Deutsch, Französisch, Spanisch, Ungarisch, Polnisch, Portugiesisch und Japanisch, je Server wählbar |
 | 🎨 Eigenes Design je Server | Eigene Embed-Farbe, eigenes Button-Emoji, eigener Button-Stil |
 | 📜 Prüfprotokoll | Ein optionaler Log-Kanal hält jedes Ereignis eines Gewinnspiels fest |
 | 🧑‍⚖️ Manager-Rolle | Gib die Steuerung der Gewinnspiele weiter, ohne *Server verwalten* zu vergeben |

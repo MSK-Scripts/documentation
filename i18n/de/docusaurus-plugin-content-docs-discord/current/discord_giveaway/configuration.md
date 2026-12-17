@@ -33,7 +33,7 @@ All diese Einstellungen kannst du auch im [**Web-Dashboard**](./getting-started.
 
 | Option | Wert | Standard | Beschreibung |
 |---|---|---|---|
-| `lang <Wert>` | `en` · `de` · `fr` · `es` · `hu` · `pl` · `pt` | `en` | Sprache des Bots auf diesem Server |
+| `lang <Wert>` | `en` · `de` · `fr` · `es` · `hu` · `pl` · `pt` · `ja` | `en` | Sprache des Bots auf diesem Server |
 | `color <Wert>` | `#RRGGBB` | `#00e676` | Akzentfarbe des Embeds |
 | `emoji <Wert>` | ein beliebiges Emoji | 🎉 | Emoji auf dem Teilnahme-Button |
 | `button <Wert>` | `PRIMARY` · `SECONDARY` · `SUCCESS` · `DANGER` | `PRIMARY` | Stil des Teilnahme-Buttons |
