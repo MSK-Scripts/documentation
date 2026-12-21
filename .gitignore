@@ -9,6 +9,7 @@
 .cache-loader
 .claude/
 CLAUDE.md
+AGENTS.md
 
 # Graphify
 graphify-out/*
