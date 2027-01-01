@@ -33,7 +33,6 @@ const content = {
           <strong>Moritz Kohm</strong><br />
           Hauptstraße 103<br />
           68535 Edingen-Neckarhausen
-          35410 Hungen
         </p>
 
         <h2>Haftungsausschluss</h2>
