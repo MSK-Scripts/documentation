@@ -61,6 +61,12 @@ Datei- und Bild-Uploads laufen aus Sicherheitsgründen **über den Server**:
 
 ---
 
+## Backups
+
+Datenbank und hochgeladene Dateien werden jeden Tag gesichert. Eine verschlüsselte Kopie liegt bei der Hetzner Online GmbH in Deutschland, die den Inhalt nicht lesen kann. Gelöschte Einsendungen können noch bis zu 14 Monate in den Backups enthalten sein und fallen dann automatisch heraus.
+
+---
+
 ## Schutz vor Missbrauch
 
 | Maßnahme | Details |

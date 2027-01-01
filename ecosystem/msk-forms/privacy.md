@@ -53,6 +53,12 @@ File and image uploads are handled **server-proxied** for safety:
 
 ---
 
+## Backups
+
+The database and uploaded files are backed up every day. An encrypted copy is kept with Hetzner Online GmbH in Germany, who cannot read the content. Deleted submissions can remain in the backups for up to 14 months, then they drop out automatically.
+
+---
+
 ## Abuse protection
 
 | Control | Detail |

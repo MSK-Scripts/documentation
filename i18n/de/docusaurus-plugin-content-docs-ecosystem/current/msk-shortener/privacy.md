@@ -152,7 +152,11 @@ Das beiliegende Skript `backup.sh` legt täglich einen SQL-Dump an (standardmä�
 Uhr) und hält ihn **14 Tage** vor. Backups enthalten alles aus der Datenbank, also auch
 gehashte IPs und Passwort-Hashes, aber keine IPs und keine Passwörter im Klartext.
 
-Sie sicher aufzubewahren, ist deine Aufgabe. Denk an:
+Auf unserer eigenen Instanz unter s.msk-scripts.de geht eine verschlüsselte Kopie dieser Dumps
+zusätzlich an die Hetzner Online GmbH in Deutschland. Ein gelöschter Link kann bis zu sechs
+Wochen in den Backups enthalten sein.
+
+Beim Selbsthosten ist es deine Aufgabe, sie sicher aufzubewahren. Denk an:
 
 - den Dump verschlüsseln (`gpg --symmetric`)
 - ihn außer Haus schaffen (rsync, S3 mit SSE, restic nach Backblaze und Ähnliches)

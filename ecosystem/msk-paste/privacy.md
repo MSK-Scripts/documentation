@@ -89,8 +89,8 @@ The paste **content itself is not encrypted at rest**. The password gates access
 When you enable burn-after-read, the first successful view triggers an **atomic SQL `DELETE`** in the same round-trip as the read. This means:
 
 - Two concurrent viewers cannot both see the content, only one wins the race; the other gets the "burned" view.
-- After deletion, the row is gone. No soft-delete, no recovery.
-- Even the operator (you, if self-hosting) cannot retrieve the content after consumption.
+- After deletion, the row is gone. No soft-delete. Only a nightly [backup](#database-backups) made before the view can still contain the paste.
+- Apart from such a backup, even the operator (you, if self-hosting) cannot retrieve the content after consumption.
 
 ---
 
@@ -108,7 +108,9 @@ If you want immediate deletion at expiry instead of nightly cleanup, simply run 
 
 The included `backup.sh` script creates a daily SQL dump (default: 03:00) with **14-day retention**. Backups contain everything in the database, including hashed IPs and password hashes, but not plain text IPs or passwords.
 
-You are responsible for storing backups securely. Consider:
+On our own instance at paste.msk-scripts.de, an encrypted copy of these dumps also goes to Hetzner Online GmbH in Germany. A deleted paste can remain in the backups for up to six weeks.
+
+If you host it yourself, you are responsible for storing backups securely. Consider:
 
 - Encrypting the dump at rest (`gpg --symmetric`)
 - Sending it off-site (rsync, S3 with SSE, restic to Backblaze, …)

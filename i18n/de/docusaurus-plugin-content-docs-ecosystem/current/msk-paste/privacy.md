@@ -112,8 +112,10 @@ Ist die Funktion aktiv, löst der erste erfolgreiche Aufruf ein **atomares SQL-`
 selben Durchgang wie das Lesen aus. Das bedeutet:
 
 - Zwei gleichzeitige Betrachter können den Inhalt nicht beide sehen. Nur einer gewinnt das Rennen, der andere sieht den Zustand „verbrannt".
-- Nach dem Löschen ist die Zeile weg. Kein Ausblenden, keine Wiederherstellung.
-- Selbst der Betreiber, also du beim Selbsthosten, kommt danach nicht mehr an den Inhalt.
+- Nach dem Löschen ist die Zeile weg, sie wird nicht bloß ausgeblendet. Nur ein nächtliches
+  [Backup](#datenbank-backups) von vor dem Aufruf kann den Paste noch enthalten.
+- Von so einem Backup abgesehen kommt selbst der Betreiber, also du beim Selbsthosten, danach
+  nicht mehr an den Inhalt.
 
 ---
 
@@ -137,7 +139,11 @@ Das beiliegende Skript `backup.sh` legt täglich einen SQL-Dump an (standardmä�
 Uhr) und hält ihn **14 Tage** vor. Backups enthalten alles aus der Datenbank, also auch
 gehashte IPs und Passwort-Hashes, aber keine IPs und keine Passwörter im Klartext.
 
-Sie sicher aufzubewahren, ist deine Aufgabe. Denk an:
+Auf unserer eigenen Instanz unter paste.msk-scripts.de geht eine verschlüsselte Kopie dieser Dumps
+zusätzlich an die Hetzner Online GmbH in Deutschland. Ein gelöschter Paste kann bis zu sechs
+Wochen in den Backups enthalten sein.
+
+Beim Selbsthosten ist es deine Aufgabe, sie sicher aufzubewahren. Denk an:
 
 - den Dump verschlüsseln (`gpg --symmetric`)
 - ihn außer Haus schaffen (rsync, S3 mit SSE, restic nach Backblaze und Ähnliches)

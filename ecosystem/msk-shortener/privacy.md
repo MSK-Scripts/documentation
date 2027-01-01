@@ -126,7 +126,9 @@ A nightly cron job (`scripts/cleanup.ts`) runs `DELETE FROM links WHERE expires_
 
 The included `backup.sh` script creates a daily SQL dump (default: 03:00) with **14-day retention**. Backups contain everything in the database, including hashed IPs and password hashes, but not plain text IPs or passwords.
 
-You are responsible for storing backups securely. Consider:
+On our own instance at s.msk-scripts.de, an encrypted copy of these dumps also goes to Hetzner Online GmbH in Germany. A deleted link can remain in the backups for up to six weeks.
+
+If you host it yourself, you are responsible for storing backups securely. Consider:
 
 - Encrypting the dump at rest (`gpg --symmetric`)
 - Sending it off-site (rsync, S3 with SSE, restic to Backblaze, …)
